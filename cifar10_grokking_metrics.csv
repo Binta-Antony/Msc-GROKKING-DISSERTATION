@@ -1,0 +1,7 @@
+initialization,seed,memorization_step_99,generalization_step_80,grokking_delay,peak_validation_accuracy,peak_validation_step,final_training_accuracy,final_validation_accuracy,final_generalization_gap
+2,1,2900,,,0.327,600,0.992,0.197,0.7949999999999999
+2,2,2250,,,0.315,375,0.906,0.172,0.734
+4,1,4500,,,0.268,7500,0.498,0.182,0.316
+4,2,4750,,,0.263,4250,0.99,0.239,0.751
+8,1,12250,,,0.21,9250,0.998,0.193,0.8049999999999999
+8,2,12500,,,0.208,13500,0.995,0.199,0.796

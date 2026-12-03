@@ -1,0 +1,13 @@
+dataset,initialization,seed,memorization_step_99,generalization_step_80,generalization_delay,evaluation_split,final_evaluation_accuracy,final_training_accuracy,final_weight_norm,generalization_threshold_reached
+CIFAR-10,2,1,2900,,,validation,0.197,0.992,27.31210708618164,False
+CIFAR-10,2,2,2250,,,validation,0.172,0.906,27.764833450317383,False
+CIFAR-10,4,1,4500,,,validation,0.182,0.498,42.747520446777344,False
+CIFAR-10,4,2,4750,,,validation,0.239,0.99,43.11259841918945,False
+CIFAR-10,8,1,12250,,,validation,0.193,0.998,80.40985107421875,False
+CIFAR-10,8,2,12500,,,validation,0.199,0.995,80.60455322265625,False
+MNIST,2,1,60,19.0,-41.0,test,0.9064,1.0,37.34979275622699,True
+MNIST,2,2,70,20.0,-50.0,test,0.8793,1.0,34.59921346578616,True
+MNIST,4,1,667,8004.0,7337.0,test,0.9035,1.0,44.61868505024419,True
+MNIST,4,2,667,9338.0,8671.0,test,0.8983,1.0,44.121490424828295,True
+MNIST,8,1,2001,33350.0,31349.0,test,0.8952,1.0,53.06858968760476,True
+MNIST,8,2,2001,36018.0,34017.0,test,0.8949,1.0,51.55991674458359,True
