@@ -60,9 +60,9 @@ The main code records are:
 
 | Notebook | Contents |
 |---|---|
-| `MNIST_1_Initialization_scales_2_4_and_8_per_5_seeds_.ipynb` *(or the GitHub-ready MNIST filename if renamed)* | MNIST reference training implementation and analysis of 15 saved MNIST runs |
-| `CIFAR10_Grokking_Experiments_GitHub_Ready.ipynb` | Historical CIFAR-10 experiments at scales 2, 4 and 8, including pilots, continuations and analysis through 15,000 steps |
-| `CIFAR10_Init8_Seed3_50000_GitHub_Ready.ipynb` | Fresh Seed 3 training to 50,000 steps; comparison of Seeds 1–3 from saved CSV histories; checkpoint-based output diagnostics |
+| `MNIST_1_Initialization_scales_2_4_and_8_per_5_seeds_.ipynb`  | MNIST reference training implementation and analysis of 15 saved MNIST runs |
+| `CIFAR10_1_Grokking_Experiments_10.ipynb` | Historical CIFAR-10 experiments at scales 2, 4 and 8, including pilots, continuations and analysis through 15,000 steps |
+| `CIFAR10_2__Init8_Seed3_50000.ipynb` | Fresh Seed 3 training to 50,000 steps; comparison of Seeds 1–3 from saved CSV histories; checkpoint-based output diagnostics |
 | `figures/` | Uploaded accuracy, loss and generalization-analysis figures |
 
 **Results files:** MNIST per-run CSVs follow `mnist_init{scale}_seed{seed}.csv` (15 files). Final CIFAR-10 histories follow `cifar10_init8_seed{seed}_step50000.csv` (three files). Their exact GitHub locations should be checked against the uploaded repository; notebook analysis cells still reference the original Google Drive locations.
