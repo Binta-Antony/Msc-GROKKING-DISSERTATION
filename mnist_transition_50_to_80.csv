@@ -1,0 +1,7 @@
+initialization,seed,memorization_step,test_50_step,test_80_step,transition_50_to_80,both_after_memorization
+2,1,60,5,19,14,False
+2,2,70,5,20,15,False
+4,1,667,70,8004,7934,False
+4,2,667,80,9338,9258,False
+8,1,2001,20010,33350,13340,True
+8,2,2001,22011,36018,14007,True

@@ -1,0 +1,7 @@
+initialization,seed,first_80_step,sustained_above_80,minimum_accuracy_after_80,final_test_accuracy
+2,1,19,True,0.8078000000000001,0.9064
+2,2,20,True,0.8059,0.8793
+4,1,8004,True,0.8009,0.9035
+4,2,9338,True,0.8071,0.8983
+8,1,33350,True,0.801,0.8952
+8,2,36018,True,0.8024,0.8949

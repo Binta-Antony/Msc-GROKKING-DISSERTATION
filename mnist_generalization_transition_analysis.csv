@@ -1,0 +1,7 @@
+initialization,seed,memorization_step,test_20_step,test_80_step,transition_width_steps,post_memorization_delay
+2,1,60,2,19,17,-41
+2,2,70,2,20,18,-50
+4,1,667,10,8004,7994,7337
+4,2,667,18,9338,9320,8671
+8,1,2001,6670,33350,26680,31349
+8,2,2001,8671,36018,27347,34017

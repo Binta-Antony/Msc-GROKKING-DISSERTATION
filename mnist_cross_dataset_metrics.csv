@@ -1,0 +1,7 @@
+initialization,seed,memorization_step_99,generalization_step_80,generalization_delay,peak_test_accuracy,peak_test_step,final_train_accuracy,final_test_accuracy,final_logged_step
+2,1,60,19,-41,0.9097,18009,1.0,0.9064,99383
+2,2,70,20,-50,0.9119,28014,1.0,0.8793,99383
+4,1,667,8004,7337,0.9042,98716,1.0,0.9035,99383
+4,2,667,9338,8671,0.9021,85376,1.0,0.8983,99383
+8,1,2001,33350,31349,0.8962,94047,1.0,0.8952,99383
+8,2,2001,36018,34017,0.8958,95381,1.0,0.8949,99383

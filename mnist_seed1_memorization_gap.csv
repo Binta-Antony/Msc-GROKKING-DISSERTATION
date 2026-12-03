@@ -1,0 +1,4 @@
+initialization,train_99_step,test_accuracy_at_train_99,test_loss_at_train_99,final_logged_test_accuracy
+2,60,88.64,0.2898,90.64
+4,667,71.64,0.9429,90.35
+8,2001,18.35,40.4062,89.52
